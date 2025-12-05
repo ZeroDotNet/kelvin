@@ -11,7 +11,7 @@ require (
 	github.com/gorilla/mux v1.7.4
 	github.com/onsi/ginkgo v1.12.0 // indirect
 	github.com/onsi/gomega v1.9.0 // indirect
-	github.com/sirupsen/logrus v1.5.0
+	github.com/sirupsen/logrus v1.8.3
 	github.com/stefanwichmann/go.hue v0.0.0-20191102085005-2bc19682969e
 	github.com/stefanwichmann/lanscan v0.0.0-20190324154315-2a77f896f93a // indirect
 	gopkg.in/yaml.v2 v2.2.8 // indirect
